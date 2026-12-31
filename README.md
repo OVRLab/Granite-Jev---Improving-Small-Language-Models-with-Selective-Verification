@@ -24,6 +24,9 @@ saved numerical outcomes and analysis scripts. It checks the original statistics
 and manuscript values without model inference, GPU access or provider credentials.
 It does not rerun original generation or independently validate all original grading.
 
+The [main LaTeX source](main.tex) is also available at the path linked from the
+supplement. Use the reproduction ZIP for the complete compilable project.
+
 [Archive checksum](reproduction/SHA256SUMS) · [File manifest](reproduction/manifest.json)
 
 ## Citation and scope

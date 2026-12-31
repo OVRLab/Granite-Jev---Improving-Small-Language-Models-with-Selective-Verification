@@ -5,18 +5,23 @@ Baali, [arXiv:2612.48651](https://arxiv.org/abs/2612.48651).
 
 ## Read and reproduce
 
-- [Published paper](../paper.pdf)
-- [Extended results](../supplement/extended_results.pdf)
-- [Numerical reproduction and manuscript source ZIP](../reproduction/sar-arxiv-v1-reproduction.zip)
+- [Latest paper on arXiv](https://arxiv.org/pdf/2612.48651)
+- [Latest manuscript source on arXiv](https://arxiv.org/src/2612.48651)
+- [arXiv v1 extended results](../supplement/extended_results.pdf)
+- [arXiv v1 numerical reproduction and manuscript source ZIP](../reproduction/sar-arxiv-v1-reproduction.zip)
 - [Reproduction manifest and file hashes](../reproduction/manifest.json)
 - [Runnable SAR code and study sources](https://github.com/OVRLab/jev-guided-decoding)
 - [Current Hugging Face runner](https://huggingface.co/OVRLab/granite-jev-1b-sampling)
 - [Exact Hugging Face revision cited by the paper](https://huggingface.co/OVRLab/granite-jev-1b-sampling/tree/57ff50e231ab83c947aa0e94c73c1a94f990820d)
 - [Original Granite 1B weights at the pinned revision](https://huggingface.co/ibm-granite/granite-4.0-1b/tree/6a7381ba1f54d684ff508d991aeb7dc580157103)
 
-The numerical bundle contains saved answer-free outcomes, analyses, tests and the
-published document sources. `make replay-results` checks the reported results;
-`make paper-reproduce` also builds both documents. No inference credential is
+The numerical bundle is a fixed arXiv v1 snapshot, containing saved answer-free
+outcomes, analyses, tests and the v1 document sources. The unversioned arXiv links
+above are the entry points for the latest paper and source; this bundle does not
+automatically change when a newer paper version is posted.
+
+`make replay-results` checks the reported results; `make paper-reproduce` also
+builds both documents. No inference credential is
 needed. Fresh evaluation requires the original datasets and the researcher's own
 model/provider access.
 
